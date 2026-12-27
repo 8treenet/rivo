@@ -10,13 +10,13 @@ RIVO 是一款在本机运行的 AI 配音（TTS）桌面工具：接入你自�
 
 ## 效果试听
 
-**双人对谈 · 观点交锋**　[▶ 试听音频](assets/audio/rivo.wav?raw=true)
+**双人对谈 · 观点交锋**　[▶ 试听音频](https://raw.githubusercontent.com/8treenet/rivo/main/assets/audio/bianlun.mp3)
 
 > A：小米这手机好不好，咱们心里都有数：配置给得足，价格也实在。你要说它不行，我可不认。
 >
 > B：参数漂亮有什么用，系统和质感才是天天要面对的东西。想用一句性价比就让我点头，没那么容易。
 
-**双人对谈 · 日常推荐**　[▶ 试听音频](assets/audio/bianlun.wav?raw=true)
+**双人对谈 · 日常推荐**　[▶ 试听音频](https://raw.githubusercontent.com/8treenet/rivo/main/assets/audio/rivo.mp3)
 
 > A：最近工作顺手多了，真得夸一句 RIVO，太好用了。以前要折腾半天的活儿，现在轻轻松松就搞定，省心又省时间。
 >
